@@ -39,16 +39,6 @@ source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
 
-Optional: copy .env.example to .env and add your GEMINI_API_KEY.
-
-## Live Demo
-
-LIVE_URL_HERE
-
-## Screenshots
-
-Add screenshots here.
-
 ## Limitations
 
 Demo model; not clinically validated; not for real patient care.
